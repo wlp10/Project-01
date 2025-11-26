@@ -1,0 +1,78 @@
+/* Laptop Device 993px-1200px */
+@media screen and (max-width:1200px) {
+    #newsletter {
+        background-color: #FFF2F1;
+        padding: 100px 200px;
+    }
+}
+
+
+
+
+/* Tablet Device 641px-992px */
+@media screen and (max-width:992px) {
+    .container {
+        min-width: 80%;
+    }
+
+    #newsletter {
+        background-color: #FFF2F1;
+        padding: 50px 54px;
+    }
+
+    .input-box input {
+        height: 56px;
+    }
+
+    .input-box ::placeholder {
+        padding-left: 20px;
+        font-size: 16px;
+    }
+
+    .btn-send {
+        font-size: 16px;
+    }
+}
+
+
+
+
+/* Mobile Device 320px-640px */
+@media screen and (max-width:640px) {
+    #newsletter {
+        display: flex;
+        flex-direction: column;
+        padding: 20px 10px;
+    }
+
+    .input-box {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+
+        box-shadow: none;
+    }
+
+    .input-box input {
+        border-radius: 10px;
+        padding: 15px;
+        border-radius: 10px;
+        overflow: hidden;
+        width: 100%;
+    }
+
+    .input-box ::placeholder {
+        padding-left: 10px;
+        text-align: center;
+        font-size: 14px;
+        font-weight: 600;
+        color: #cecbcb;
+    }
+
+    .btn-send {
+        border-radius: 10px;
+        padding: 15px;
+        width: 100%;
+    }
+}

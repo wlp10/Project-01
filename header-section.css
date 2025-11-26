@@ -1,0 +1,36 @@
+/* Laptop Device 993px-1200px */
+@media screen and (max-width:1200px) {
+    .container {
+        width: 87.5%;
+    }
+
+}
+
+
+
+
+/* Tablet Device 641px-992px */
+@media screen and (max-width:992px) {
+    .container {
+        width: 87.5%;
+        margin: 0 auto;
+    }
+
+    #hero-container {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+
+
+}
+
+
+
+
+/* Mobile Device 320px-640px */
+@media screen and (max-width:640px) {
+    .container {
+        min-width: 80%;
+    }
+}

@@ -1,0 +1,47 @@
+/* Laptop Device 993px-1200px */
+@media screen and (max-width:1200px) {
+    .product-card {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .product-common {
+        width: 80%;
+    }
+
+    .product-shoes h2 {
+        text-align: center;
+    }
+
+    .product-backpack h2 {
+        text-align: center;
+        margin-top: 20px;
+    }
+
+
+
+
+    /* Tablet Device 641px-992px */
+    @media screen and (max-width:992px) {
+        .container {
+            min-width: 80%;
+        }
+
+        .product-common {
+            width: 100%;
+        }
+
+    }
+
+
+
+
+    /* Mobile Device 320px-640px */
+    @media screen and (max-width:640px) {
+        .product-common img {
+            width: 250px;
+        }
+    }

@@ -1,0 +1,47 @@
+/* Laptop Device 993px-1200px */
+@media screen and (max-width:1200px) {
+
+    #categorie-card {
+        gap: 20px;
+    }
+
+    #categorie-container h2 {
+        text-align: center;
+    }
+}
+
+
+
+/* Tablet Device 641px-992px */
+@media screen and (max-width:992px) {
+    .container {
+        min-width: 80%;
+    }
+
+    #categorie-card {
+        gap: 20px;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #categorie-container h2 {
+        text-align: center;
+    }
+
+    #categorie-container h2 {
+        padding-bottom: 10px;
+    }
+
+    .categorie-common {
+        width: 80%;
+
+    }
+}
+
+
+/* Mobile Device 320px-640px */
+@media screen and (max-width:640px) {
+    .categorie-common {
+        width: 100%;
+    }
+}

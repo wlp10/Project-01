@@ -1,0 +1,302 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins";
+}
+
+/* Header Section */
+#hero {
+    margin-bottom: 50px;
+}
+
+.container {
+    width: 1128px;
+    margin: 0 auto;
+}
+
+#header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0px;
+}
+
+.logo img {
+    width: 148px;
+}
+
+.menu-bar {
+    width: 48px;
+}
+
+/* Hero-Section */
+#hero-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #FEEAE9;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+#hero-container h1 {
+    font-size: 56px;
+    font-weight: bold;
+}
+
+#hero-container p {
+    font-size: 16px;
+    color: #4E4E4E;
+    margin-bottom: 30px;
+    width: 490px;
+}
+
+#hero-container h2 {
+    color: #FF136F;
+    margin-bottom: 10px;
+}
+
+.btn {
+    padding: 14px 20px;
+    background-color: #FF136F;
+    color: white;
+    text-transform: uppercase;
+    font-weight: bolder;
+    border: none;
+    border-radius: 10px;
+}
+
+.btn-hero:hover {
+    background-color: #154bfc;
+}
+
+#hero-product img {
+    width: 402px;
+}
+
+
+/* Categorie-Section */
+#categories {
+    margin-bottom: 80px;
+}
+
+#categorie-container h2 {
+    padding-bottom: 10px;
+}
+
+#categorie-card {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.categorie-common {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #FF9C35;
+    width: 359px;
+    min-height: 120px;
+    gap: 26px;
+    border-radius: 16px;
+    padding: 10px 30px;
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+#categorie-container {
+    cursor: pointer;
+}
+
+.categorie-common img {
+    width: 68.21px;
+}
+
+#Bag {
+    background-color: #FF136F;
+}
+
+#Bag img {
+    width: 94px;
+}
+
+#Shoes {
+    background-color: #3F07F8;
+}
+
+#Shoes img {
+    width: 152px;
+}
+
+
+
+#watch:hover {
+    background-color: #4E4E4E;
+}
+
+#Bag:hover {
+    background-color: #99876c;
+}
+
+#Shoes:hover {
+    background-color: #d379ca;
+}
+
+
+/* shoes section */
+#shoes-container {
+    margin-bottom: 100px;
+}
+
+.product-shoes h2 {
+    margin-bottom: 10px;
+}
+
+.product-card {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.shoes-name {
+    font-size: 22px;
+    font-weight: bolder;
+}
+
+.product-common h3 {
+    margin-bottom: 16px;
+    font-weight: 500;
+
+}
+
+.product-common p {
+    font-size: 14px;
+    color: #4E4E4E;
+    margin-bottom: 16px;
+}
+
+.product-common {
+    border: 2px solid #929292;
+    padding: 24px;
+    width: 360px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 6px 20px #92929220;
+}
+
+.product-common:hover {
+    box-shadow: 0 6px 40px #92929290;
+}
+
+
+
+#btn-product {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    background-color: black;
+}
+
+#btn-buy button {
+    margin: 0 auto;
+}
+
+#btn-buy button:hover {
+    background-color: #0e010ec4;
+}
+
+#btn-product span {
+    font-size: 22px;
+}
+
+#btn-product h5 {
+    font-size: 16px;
+}
+
+
+/* Backpack-Section */
+.product-backpack {
+    margin-top: 40px;
+}
+
+.product-backpack h2 {
+    margin-bottom: 20px;
+}
+
+
+/* Footer-Section */
+footer {
+    margin-bottom: 100px;
+}
+
+#newsletter {
+    background-color: #FFF2F1;
+    padding: 146px 246px;
+}
+
+.footer-content * {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.footer-content h2 {
+    font-size: 30px;
+}
+
+.footer-content p {
+    color: #707070;
+    font-size: 16px;
+}
+
+.input-box {
+    display: flex;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    margin: 30px auto;
+    overflow: hidden;
+}
+
+.input-box input {
+    width: 521px;
+    height: 73px;
+    overflow: hidden;
+    border: none;
+    padding: 20px auto;
+    flex: 1;
+}
+
+.btn-send:hover {
+    background-color: #3F07F8;
+}
+
+.btn-send {
+    width: 157px;
+    border: none;
+    cursor: pointer;
+    background-color: #707070;
+    color: white;
+    overflow: hidden;
+    font-size: 22px;
+
+}
+
+.input-box ::placeholder {
+    padding-left: 30px;
+    font-size: 22px;
+    font-weight: 600;
+    color: #cecbcb;
+}
+
+
+
+
+
+
+
+
+
+
+
